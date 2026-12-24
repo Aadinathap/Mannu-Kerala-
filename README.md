@@ -1,5 +1,5 @@
 # Mannu-Kerala-
-A full-stack web application for Kerala agriculture featuring regional soil profiling, crop profitability calculators, market price trends, climate hazard assessments, and automated PDF reporting.
+A full-stack web application for Kerala agriculture featuring regional soil profiling, crop profitability calculators, market price trends, climate hazard assessments, and automated PDF reporting created byy meee
 # Kerala Agri-Analytics & Soil Intelligence Platform
 
 A data-driven web application designed to help farmers, researchers, and agricultural planners in Kerala analyze soil conditions, forecast crop profitability, monitor market trends, and assess climate risks.
